@@ -1,0 +1,45 @@
+name: smart_clinic
+description: Smart Clinic Application - Local SQLite Version
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # قاعدة البيانات المحلية
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # التخزين المؤقت
+  shared_preferences: ^2.2.2
+  
+  # إدارة الحالة
+  provider: ^6.1.1
+  
+  # تنسيق التواريخ والأرقام
+  intl: ^0.19.0
+  
+  # أيقونات
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+  
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
